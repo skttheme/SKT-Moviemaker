@@ -1,0 +1,244 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"Project-Id-Version: SKT Moviemaker\n"
+"POT-Creation-Date: 2024-09-27 12:30+0530\n"
+"PO-Revision-Date: 2024-09-27 12:30+0530\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.4.3\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
+"X-Poedit-WPHeader: style.css\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.min.js\n"
+
+#: footer.php:43
+msgid "facebook"
+msgstr ""
+
+#: footer.php:46
+msgid "twitter"
+msgstr ""
+
+#: footer.php:49
+msgid "linkedin"
+msgstr ""
+
+#: footer.php:53
+msgid "Youtube"
+msgstr ""
+
+#: footer.php:57
+msgid "Instagrama"
+msgstr ""
+
+#: footer.php:101
+msgid "Theme By "
+msgstr ""
+
+#. Author of the plugin/theme
+#: footer.php:104 footer.php:106 inc/about-themes.php:28
+msgid "SKT Themes"
+msgstr ""
+
+#: functions.php:30
+msgid "Primary Menu"
+msgstr ""
+
+#: functions.php:74
+msgid "Thank you for installing SKT Moviemaker!"
+msgstr ""
+
+#: functions.php:75
+msgid ""
+"SKT Barbecue comes with 150+ ready to use Elementor templates. Install the "
+"SKT Templates plugin to get started."
+msgstr ""
+
+#: functions.php:99
+msgid "Sidebar"
+msgstr ""
+
+#: functions.php:100
+msgid "Appears on sidebar"
+msgstr ""
+
+#: functions.php:109
+msgid "Footer Column 1"
+msgstr ""
+
+#: functions.php:110 functions.php:120 functions.php:130 functions.php:140
+msgid "Appears on page footer"
+msgstr ""
+
+#: functions.php:119
+msgid "Footer Column 2"
+msgstr ""
+
+#: functions.php:129
+msgid "Footer Column 3"
+msgstr ""
+
+#: functions.php:139
+msgid "Footer Column 4"
+msgstr ""
+
+#: header.php:24
+msgid "Skip to content"
+msgstr ""
+
+#: header.php:47
+msgid "Menu"
+msgstr ""
+
+#: inc/about-themes.php:5
+msgid "About Theme"
+msgstr ""
+
+#: inc/about-themes.php:15
+msgid "Theme Information"
+msgstr ""
+
+#: inc/about-themes.php:17
+msgid ""
+"MovieMaker WordPress theme is response. It can be used for film, motion "
+"picture, cinema, flick, feature, motion picture film and picture. Suitable "
+"for cinematographer, videographers and photographers for showcasing their "
+"portfolio is a nice fashion. Compatible with major popular plugins of SEO, "
+"contact form etc."
+msgstr ""
+
+#: inc/about-themes.php:18
+msgid "Free Vs Pro"
+msgstr ""
+
+#: inc/about-themes.php:23
+msgid "Live Demo"
+msgstr ""
+
+#: inc/about-themes.php:24
+msgid "Buy Pro"
+msgstr ""
+
+#: inc/about-themes.php:25
+msgid "Documentation"
+msgstr ""
+
+#: inc/customizer.php:70
+msgid "Color Scheme"
+msgstr ""
+
+#: inc/customizer.php:71
+msgid "More color options in PRO Version"
+msgstr ""
+
+#: inc/customizer.php:78
+msgid "Page Header Settings"
+msgstr ""
+
+#: inc/customizer.php:88
+msgid "Page Header Banner"
+msgstr ""
+
+#: inc/customizer.php:104 inc/customizer.php:135
+msgid "Checked to hide banner"
+msgstr ""
+
+#: inc/customizer.php:109
+msgid "Post Header Settings"
+msgstr ""
+
+#: inc/customizer.php:119
+msgid "Post Header Banner"
+msgstr ""
+
+#: inc/customizer.php:123 inc/customizer.php:155
+msgid "Select Logo"
+msgstr ""
+
+#: inc/customizer.php:124 inc/customizer.php:156
+msgid "Remove Logo"
+msgstr ""
+
+#: inc/customizer.php:125 inc/customizer.php:157
+msgid "Change Logo"
+msgstr ""
+
+#: inc/customizer.php:140
+msgid "Footer Info Box"
+msgstr ""
+
+#: inc/customizer.php:151
+msgid "Footer Logo"
+msgstr ""
+
+#: inc/customizer.php:167
+msgid "Footer Logo Link"
+msgstr ""
+
+#: inc/customizer.php:178
+msgid "Add Facebook Link"
+msgstr ""
+
+#: inc/customizer.php:188
+msgid "Add Twitter Link"
+msgstr ""
+
+#: inc/customizer.php:197
+msgid "Add Linkedin Link"
+msgstr ""
+
+#: inc/customizer.php:207
+msgid "Add Youtube Link"
+msgstr ""
+
+#: inc/customizer.php:217
+msgid "Add Instagram Link"
+msgstr ""
+
+#: inc/customizer.php:229
+msgid "Uncheck To Show This Section"
+msgstr ""
+
+#: template-fullwide.php:17
+msgid "Pages:"
+msgstr ""
+
+#: template-fullwide.php:21
+msgid "Page"
+msgstr ""
+
+#. Theme Name of the plugin/theme
+msgid "SKT Moviemaker"
+msgstr ""
+
+#. Theme URI of the plugin/theme
+msgid "https://www.sktthemes.org/shop/free-movie-studio-wordpress-theme/"
+msgstr ""
+
+#. Description of the plugin/theme
+msgid ""
+"MovieMaker WordPress theme is response. It can be used for film, motion "
+"picture, cinema, flick, feature, motion picture film and picture. Suitable "
+"for cinematographer, videographers and photographers for showcasing their "
+"portfolio is a nice fashion. Compatible with major popular plugins of SEO, "
+"contact form etc. Documentation: https://www.sktthemesdemo.net/documentation/"
+"skt-videography-doc/"
+msgstr ""
+
+#. Author URI of the plugin/theme
+msgid "https://www.sktthemes.org"
+msgstr ""
+
+#. Template Name of the plugin/theme
+msgid "Full Wide"
+msgstr ""
